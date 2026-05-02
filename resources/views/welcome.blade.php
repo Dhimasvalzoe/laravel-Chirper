@@ -12,6 +12,8 @@
     <link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet" type="text/css" />  
 </head>
 
+<h2>Saya berhasil deploy 🚀</h2>
+
 <footer style="
     position: fixed;
     bottom: 0;
@@ -49,6 +51,11 @@
             </div>
         </div>
     </main>
+    <h1>Daftar Chirps</h1>
+
+@foreach ($chirps as $chirp)
+    <p>{{ $chirp }}</p>
+@endforeach
 
     </div>
 </footer>
